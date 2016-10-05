@@ -1,4 +1,3 @@
-## Title
 Math Quest is an RPG-style adventure game that teaches and reinforces basic arithmetic practices and skills in a virtual world setting. 
 ## Grade/Age
 The game Math Quest is designed for elementary school children in the 1st to 3nd grade. Since many students do not adequately learn math ideas on their first attempt, Math Quest is meant to reinforce concepts like basic arithmetic. While Math Quest is primarily designed for 1st-2nd graders, any student who needs extra math practice has the potential to benefit from playing the game. 
