@@ -1,4 +1,3 @@
-# Overview 
 ## Title
 Math Quest is an RPG-style adventure game that teaches and reinforces basic arithmetic practices and skills in a virtual world setting. 
 ## Grade/Age
